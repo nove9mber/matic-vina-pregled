@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Vinska kuća Matić;;;
+FN:Vinska kuća Matić
+ORG:MATIĆ VINA d.o.o.
+X-ABShowAs:COMPANY
+ADR;TYPE=WORK:;;Baškoti 4;Višnjan;Istra;52463;Hrvatska
+TEL;TYPE=WORK,VOICE:+385919021625
+EMAIL;TYPE=INTERNET,WORK:vina-matic@inet.hr
+URL:https://www.matic-vina.hr/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/vinskakucamatic/
+NOTE:Instagram: @vinskakucamatic
+END:VCARD
